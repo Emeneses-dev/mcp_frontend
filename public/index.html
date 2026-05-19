@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>librarycomponents MCP</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: ui-sans-serif, system-ui, sans-serif;
+      }
+      body {
+        max-width: 640px;
+        margin: 4rem auto;
+        padding: 0 1.25rem;
+        line-height: 1.55;
+      }
+      h1 { margin-bottom: 0.25rem; }
+      .muted { opacity: 0.65; font-size: 0.95rem; }
+      code, pre {
+        font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      }
+      pre {
+        background: rgba(127, 127, 127, 0.12);
+        padding: 0.85rem 1rem;
+        border-radius: 8px;
+        overflow-x: auto;
+      }
+      .status {
+        display: inline-block;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        background: #16a34a;
+        color: white;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>librarycomponents MCP</h1>
+    <p class="muted">
+      <span class="status">online</span>
+      Servidor MCP de documentación de componentes para edmachina.
+    </p>
+
+    <h2>Endpoint</h2>
+    <p>El endpoint MCP vive en <code>/mcp</code>.</p>
+
+    <h2>Configurar en Claude Code</h2>
+    <pre><code>claude mcp add --transport http librarycomponents \
+  https://&lt;este-dominio&gt;/mcp \
+  --header "Authorization: Bearer &lt;shared-secret&gt;"</code></pre>
+
+    <p class="muted">
+      Las requests sin <code>Authorization</code> válida reciben 401 si el servidor
+      tiene <code>MCP_SHARED_SECRET</code> configurado.
+    </p>
+  </body>
+</html>
