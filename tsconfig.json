@@ -12,13 +12,6 @@
     "rootDir": "./",
     "outDir": "./dist"
   },
-  "include": [
-    "library-mcp.ts",
-    "start-mcp.ts",
-    "main.ts"
-  ],
-  "exclude": [
-    "node_modules",
-    "dist"
-  ]
-} 
+  "include": ["main.ts", "lib/**/*.ts", "api/**/*.ts"],
+  "exclude": ["node_modules", "dist", ".vercel"]
+}

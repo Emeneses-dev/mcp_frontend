@@ -6,20 +6,22 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/start-mcp.js",
-    "dev": "tsc && node dist/start-mcp.js"
+    "start": "node dist/main.js",
+    "dev": "tsc && node dist/main.js",
+    "local": "npx -y @modelcontextprotocol/inspector npx -y tsx main.ts",
+    "typecheck": "tsc --noEmit",
+    "vercel-dev": "npx -y vercel dev",
+    "vercel-deploy": "npx -y vercel deploy"
   },
   "author": "Emiliano Meneses",
   "license": "ISC",
   "dependencies": {
-    "@modelcontextprotocol/server-github": "^2025.4.8",
-    "axios": "^1.9.0",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@octokit/rest": "^22.0.0",
     "dotenv": "^16.5.0",
     "zod": "^3.25.56"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1",
-    "@octokit/rest": "^22.0.0",
     "@types/node": "^22.15.30",
     "typescript": "^5.0.0"
   }
